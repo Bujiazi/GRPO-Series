@@ -71,6 +71,8 @@ This repository contains implementations of several of our GRPO projects: [Pave-
 
 ## 📜 News
 
+**[2026/12/3]** [Pave-GRPO](https://arxiv.org/abs/2606.01636) is accepted by AAAI 2027! 🎉🎉🎉 
+
 **[2026/8/15]** The code for [Pave-GRPO](https://arxiv.org/abs/2606.01636) and [AdaGRPO](https://arxiv.org/abs/2606.06828) is released! 🚀🚀🚀
 
 **[2026/6/5]** The [AdaGRPO](https://arxiv.org/abs/2606.06828) paper is released! 🔥🔥🔥
