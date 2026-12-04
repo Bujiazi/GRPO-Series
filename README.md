@@ -7,7 +7,7 @@ This repository contains implementations of several of our GRPO projects: [Pave-
 
 (*Equal Contribution)(<sup>§</sup>Project Leader)(<sup>†</sup>Corresponding Author)
 
-**[Pave-GRPO: Beyond Instantaneous Guidance through Principled Average Velocity Decomposition](https://arxiv.org/abs/2606.01636)** 
+[**AAAI 2027**] **[Pave-GRPO: Beyond Instantaneous Guidance through Principled Average Velocity Decomposition](https://arxiv.org/abs/2606.01636)** 
 </br>
 [Pengyang Ling*](https://scholar.google.com/citations?user=zO45c2QAAAAJ&hl=zh-CN),
 [Jiazi Bu*](https://scholar.google.com/citations?user=a8h9Di4AAAAJ),
